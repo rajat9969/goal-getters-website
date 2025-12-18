@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Goal Getters | Academic Success</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="container nav-flex">
+            <div class="logo-container">
+                <img src="images/logo.jpg" alt="Goal Getters" class="nav-logo">
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#contact" class="btn-nav">Get Quote</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <header id="home" class="hero">
+        <div class="container">
+            <img src="images/logo.jpg" alt="Logo" class="hero-logo">
+            <h1>Achieve 100% Academic Success</h1>
+            <h2>Expert Help for Students in USA, UK, Canada & Australia</h2>
+            <div class="hero-btns">
+                <a href="#contact" class="btn btn-primary">Order Now</a>
+                <a href="https://wa.me/919876543210" class="btn btn-outline">WhatsApp Us</a>
+            </div>
+        </div>
+    </header>
+
+    <section id="services" class="section">
+        <div class="container">
+            <h2 class="section-title">Our Premium Services</h2>
+            <div class="services-grid">
+                <div class="card">
+                    <i class="fas fa-book-open icon"></i>
+                    <h3>Assignment Help</h3>
+                    <p>Daily assignment support across all subjects.</p>
+                </div>
+                <div class="card">
+                    <i class="fas fa-pen-fancy icon"></i>
+                    <h3>Essay Writing</h3>
+                    <p>Structured, argumentative, and narrative essays.</p>
+                </div>
+                <div class="card">
+                    <i class="fas fa-graduation-cap icon"></i>
+                    <h3>Dissertation</h3>
+                    <p>Complete thesis writing and proposal support.</p>
+                </div>
+                <div class="card">
+                    <i class="fas fa-chart-line icon"></i>
+                    <h3>Case Study</h3>
+                    <p>In-depth analysis for Business & Law.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="section bg-light">
+        <div class="container form-wrapper">
+            <h2 class="section-title">Get a Free Quote</h2>
+            <p style="text-align: center; margin-bottom: 20px;">We will reply instantly via WhatsApp.</p>
+            
+            <form id="orderForm">
+                <input type="text" id="name" placeholder="Your Name" required>
+                <select id="country">
+                    <option value="USA">USA</option>
+                    <option value="UK">UK</option>
+                    <option value="Canada">Canada</option>
+                    <option value="Australia">Australia</option>
+                </select>
+                <select id="service">
+                    <option value="Assignment">Assignment Help</option>
+                    <option value="Dissertation">Dissertation</option>
+                    <option value="Essay">Essay Writing</option>
+                </select>
+                <textarea id="details" rows="4" placeholder="Describe your assignment..." required></textarea>
+                <button type="submit" class="btn btn-primary full-width">Send Request</button>
+            </form>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <p>&copy; 2025 Goal Getters. All Rights Reserved.</p>
+        <div class="socials">
+            <a href="https://instagram.com"><i class="fab fa-instagram"></i></a>
+            <a href="https://facebook.com"><i class="fab fa-facebook"></i></a>
+        </div>
+    </footer>
+
+    <script>
+        document.getElementById('orderForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            // 1. Get User Input
+            var name = document.getElementById('name').value;
+            var country = document.getElementById('country').value;
+            var service = document.getElementById('service').value;
+            var details = document.getElementById('details').value;
+
+            // 2. Format Message
+            // REPLACE '919876543210' WITH YOUR PHONE NUMBER
+            var phone = "919876543210"; 
+            var text = "*New Order Request*%0A" + 
+                       "Name: " + name + "%0A" + 
+                       "Country: " + country + "%0A" + 
+                       "Service: " + service + "%0A" + 
+                       "Details: " + details;
+
+            // 3. Open WhatsApp
+            window.location.href = "https://wa.me/" + phone + "?text=" + text;
+        });
+    </script>
+</body>
+</html>
